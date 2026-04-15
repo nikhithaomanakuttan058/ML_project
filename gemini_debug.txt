@@ -1,0 +1,33 @@
+STATUS: 200
+BODY: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "[\n  {\"text\": \"Bonjour le monde\", \"language\": \"French\", \"confidence\": 0.99}\n]",
+            "thoughtSignature": "EoYFCoMFAb4+9vsKULj3IbAK3RBRKbTzjXjslJc6J1uaDF5gGaFQVEA6muosfoeRFaLpwKJpKIHIZD+7LvbhKMyURzLxjwzW4HS1UrOHM5xtI8zKkpUgIEHLzhIPw02D5ggL7r81bj1aM4vU2yw91z/axjxKVJC59M0tAWhRbIu0FJzreicLWKcdUdoh0iSVJ7gK0BO6nR4g4X+u6lKeMZMg1rXS3/RHhCGUGAz9GfuKxKE/pZbJZmv09mwv0Xkd39xjKSmkjD6JGJAoy+yW866zdOuzm1FMSs9mm3mTlNwnWoZsT1qHwxBobuUCK/5Vjnq07mtKvguI92dW57gjSghdm4SHtFQHkZm77K6POTFZsij8KiSbPlpF6hDw7Ws/4B7mg1QiAGCreZ6XzFTW0Nbp4SH4x5wp2+f7nx7b+wU5NBWZZcqZ5AXYtpX+GFpUrWUshW9YLiKOnRFlJYHy1XKDVbfUFnSSZ55npeclhYzsaURIG/T5EG6HJMHIoVWSuDHgDP+GTI232HBR6oTVfSmP/gim403H6pr5QXepRWl6ajqSgP5b6VF7w0fX4RWl+Qollo5KG07UYfXooDFMUXsZqTfdhGffYsOoDpSzopoRredDH+X47eqSmwqA5LqhbzYhGBSWKfHZ0VzG5G/+4wuDmGUinmft74u4ry31s+OH5asAefGngfrOI+CIo7mQB5rfBJRQ6UQjd7BWcZ1gnNqcg4/zjhB+vhFwDbEWhqbZaY7P6EFylBIjWIwqXICceZ6pK9s22lrG+TgzQBBmxymZ0uMU7xvnqvFNuoUG8DwP+RAPb/A+b5FjWKbwzqXZZnauoi/lO0IDifzcY1arrH8BI8Z6hGP2Dg=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 172,
+    "candidatesTokenCount": 28,
+    "totalTokenCount": 375,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 172
+      }
+    ],
+    "thoughtsTokenCount": 175
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "3wHZaY_kJ5-vjuMPq5WP4Qk"
+}
+

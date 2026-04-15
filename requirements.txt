@@ -1,0 +1,14 @@
+pandas
+scikit-learn
+joblib
+streamlit
+SpeechRecognition
+audio-recorder-streamlit
+pydub
+PyPDF2
+deep-translator
+openai-whisper
+flask
+flask-cors
+google-genai
+python-dotenv

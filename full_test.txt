@@ -1,0 +1,22 @@
+=== TEST 1: Single Language Detection ===
+  ✅ "Hello how are you doing today" -> English (99%) [expected: English]
+  ✅ "Bonjour le monde comment allez vous" -> French (99%) [expected: French]
+  ✅ "Hola como estas amigo" -> Spanish (53%) [expected: Spanish]
+  ❌ "Das ist ein test" -> Estonian (36%) [expected: Dutch]
+  ✅ "this is a test sentence in english" -> English (99%) [expected: English]
+
+=== TEST 2: Mixed Language (ML fallback, no Gemini) ===
+  is_mixed: True
+  languages_found: ['French', 'English', 'Spanish']
+    -> "Hello how are you" = English (97%)
+    -> "Bonjour le monde" = French (96%)
+    -> "Hola amigos" = Spanish (52%)
+
+=== TEST 3: .env and API key loaded ===
+  API key loaded: ✅ Yes
+  Key starts with: AIzaSyBbl5...
+
+=== TEST 4: Gemini API connectivity ===
+  ❌ gemini-1.5-flash returned 404
+
+=== DONE ===

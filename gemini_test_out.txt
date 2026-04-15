@@ -1,0 +1,10 @@
+gemini-2.0-flash: 429
+gemini-2.0-flash-001: 429
+gemini-2.0-flash-lite: 429
+gemini-2.5-flash: 503
+gemini-flash-latest: 200
+   -> WORKS!
+gemini-flash-lite-latest: 200
+   -> WORKS!
+gemini-3-flash-preview: 200
+   -> WORKS!
